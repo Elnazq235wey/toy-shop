@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>گوگولیا</title>
+<style>
+    body {
+        background: linear-gradient(#000000, #7F00FF);
+        min-height: 100vh;
+        margin: 0;
+        padding: 20px;
+		padding-top: 120px;
+    }
+    h1 {
+        color: #FCFF00;
+        text-align: center;
+		margin-top: 20px;
+    }
+.banner-slider {
+        height: 50px;
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 1000;
+        background: #000;
+    }
+
+.banner-slide {
+    position: absolute;
+    width: 100%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    animation: slideShow 9s infinite;
+    opacity: 0;
+}
+
+.banner1 {
+    background: linear-gradient(90deg, #FF00FF, #00FFFF);
+    color: white;
+    animation-delay: 0s;
+}
+
+.banner2 {
+    background: linear-gradient(90deg, #00FFFF, #FFFF00);
+    color: black;
+    animation-delay: 3s;
+}
+
+.banner3 {
+    background: linear-gradient(90deg, #FFFF00, #FF00FF);
+    color: black;
+    animation-delay: 6s;
+}
+
+@keyframes slideShow {
+    0%, 33% {
+        opacity: 1;
+    }
+    34%, 100% {
+        opacity: 0;
+    }
+}
+
+.banner-slider:active .banner-slide {
+    animation-play-state: paused;
+}
+    .top-bar {
+        background: linear-gradient(90deg, #7F00FF, #000);
+        padding: 10px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: fixed;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        z-index: 999;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.5);
+    }
+    
+    .search-box {
+        flex-grow: 1;
+        max-width: 500px;
+        margin: 0 20px;
+    }
+    
+    .search-box input {
+        width: 100%;
+        padding: 8px 15px;
+        border-radius: 25px;
+        border: 2px solid #FCFF00;
+        background: rgba(0,0,0,0.5);
+        color: white;
+        font-size: 16px;
+    }
+    
+    .user-actions {
+        display: flex;
+        gap: 15px;
+    }
+    
+    .btn {
+        background: #FCFF00;
+        color: black;
+        border: none;
+        padding: 8px 15px;
+        border-radius: 20px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    
+    .btn:hover {
+        background: #FF00FF;
+        color: white;
+    }
+    
+    .cart-btn {
+        position: relative;
+    }
+    
+    .cart-count {
+        position: absolute;
+        top: -5px;
+        right: -5px;
+        background: #FF00FF;
+        color: white;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        font-size: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .kadar-banafsh {
+		position: relative;
+        background: #7F00FF;
+        padding: 40px;
+        border-radius: 20px;
+        margin: 30px auto;
+        max-width: 1500px;
+		overflow: hidden;
+    }
+	.kadar-paeen {
+        background: #9B30FF;
+        padding: 40px;
+        border-radius: 20px;
+        margin: 40px auto;
+        max-width: 1500px;
+        position: relative;
+        overflow: hidden;
+    }
+	.kadar-paeen2 {
+        background:#DC73FF;
+        padding: 40px;
+        border-radius: 20px;
+        margin: 40px auto;
+        max-width: 1500px;
+        position: relative;
+        overflow: hidden;
+    }
+	.aks-ha-moteharek {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+}
+
+.aks-ha-moteharek::-webkit-scrollbar {
+    height: 8px;
+}
+
+.aks-ha-moteharek::-webkit-scrollbar-thumb {
+    background: #FCFF00;
+    border-radius: 4px;
+}
+	.navar-arib {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #FCFF00;
+    line-height: 30px;
+    padding: 0 25px;  
+	clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 16% 50%);
+	}
+    .aks-ha {
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+    }
+	.har-aks {
+        text-align: center;
+        background: rgba(0, 0, 0, 0.2);
+        padding: 15px;
+		scroll-snap-align: start;
+    	flex-shrink: 0;
+        border-radius: 15px;
+    }
+    
+    img {
+        border-radius: 20px;
+        width: 200px;
+        height: 200px;
+        border: 3px solid #FCFF00;
+    }
+    .esm-mahsool {
+        color: #FCFF00;
+        margin-top: 10px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+	.matn-ghemat {
+		color: #FFFFFF;
+		margin-top: 10px;
+		font-size: 15px;
+	}
+	.add-to-cart-btn {
+    background: #FCFF00;
+    color: black;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 90%;
+}
+
+.add-to-cart-btn:hover {
+    background: #FF00FF;
+    color: white;
+    transform: scale(1.05);
+}
+</style>
+</head>
+<body dir="rtl">
+	<div class="banner-slider">
+        <div class="banner-slide banner1"> تخفیف ۵۰٪ | فقط امروز</div>
+        <div class="banner-slide banner2"> ارسال رایگان بالای 800 هزار تومان</div>
+        <div class="banner-slide banner3"> جدیدترین اسباب بازی ها رسید</div>
+    </div>
+<div class="top-bar">
+        
+        <div class="search-box">
+            <input type="text" placeholder=" جستجوی اسباب بازی...">
+        </div>
+            <button class="btn login-btn">ورود / ثبت نام</button>
+            <button class="btn cart-btn">
+                 سبد خرید
+                <span class="cart-count">۳</span>
+            </button>
+        </div>
+    <h1>اسباب بازی فروشی گوگولیا</h1>
+<script>
+    let cartCount = 0;
+    document.querySelector('.login-btn').addEventListener('click', function() {
+        alert('صفحه ورود باز می شود...');
+    });
+    
+    document.querySelector('.cart-btn').addEventListener('click', function() {
+        alert('سبد خرید نمایش داده می شود...');
+    });
+    
+    document.querySelector('.search-box input').addEventListener('keypress', function(e) {
+        if(e.key === 'Enter') {
+            alert('در حال جستجو برای: ' + this.value);
+        }
+    });
+	</script>
+    <div class="kadar-banafsh">
+		<div class="navar-arib">پر فروش ترین ها</div>
+        <div class="aks-ha">
+		<div class="user-actions"> 
+          <div class="har-aks">
+		    <img src="picture/3de23ab04f3c05d21b69e59c8e8be693.jpg" width="736" height="736" alt=""/>
+			<p class="esm-mahsool">عروسک خرگوشی مولانگ</p>
+			<div class="matn-ghemat">300,000 تومان</div>
+		    <button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+		  </div>
+          </div>
+			
+			<div class="har-aks">
+			<img src="picture/2dc0f511639969d94ed2a10008876116.jpg" width="600" height="644" alt=""/>
+			<p class="esm-mahsool">عروسک خرس مهربون</p>
+			<div class="matn-ghemat">400,000 تومان</div>
+				<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+        افزودن به سبد خرید
+    </button>
+		  </div>
+            
+          	<div class="har-aks">
+			<img src="picture/340b923bbc183f7568a7ad419e13a06d.jpg" width="736" height="736" alt=""/>
+			<p class="esm-mahsool">عروسک جوجه</p>
+			<div class="matn-ghemat">350,000 تومان</div>
+				<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+        افزودن به سبد خرید
+    </button>
+           	</div>
+			
+			<div class="har-aks">
+			<img src="picture/a16b644c2165e66cfcd6528a80ccf81a.jpg" width="736" height="736" alt=""/>
+			<p class="esm-mahsool">عروسک خرگوش</p>
+			<div class="matn-ghemat">500,000 تومان</div>
+				<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			</div>
+		</div>
+    </div>
+	<div class="kadar-paeen">
+	<div class="navar-arib">شنا کن!</div>
+		<div class="moteharek-container">
+			<div class="aks-ha-moteharek">
+				<div class="har-aks">
+			    <img src="picture/3c7c8d988e9cb934f4b08c10d4d8e880.jpg" width="350" height="350" alt=""/>
+				<p class="esm-mahsool">عروسک نهنگ بلوگا</p>
+				<div class="matn-ghemat">100,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				<img src="picture/6e723ca196ccca777224535a5fac9db2.jpg" width="350" height="350" alt=""/>
+				<p class="esm-mahsool">عروسک وال</p>
+				<div class="matn-ghemat">240,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				<img src="picture/af167c6f32e8d12182a305131eb15348.jpg" width="736" height="736" alt=""/>
+				<p class="esm-mahsool">عروسک هشت پا</p>
+				<div class="matn-ghemat">90,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				<img src="picture/11a86d6e3900993649b170fd4db8bd3f.jpg" width="440" height="364" alt=""/>
+				  <p class="esm-mahsool">عروسک بالشتی لاک پشت</p>
+				<div class="matn-ghemat">50,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				<img src="picture/a4ca4b52fd4bd0f2f6f082e48e222b4c.jpg" width="500" height="500" alt=""/>
+				<p class="esm-mahsool">عروسک کوسه سفید خال خالی</p>
+				<div class="matn-ghemat">84,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				<img src="picture/33ec3295a67031bfbc365044329d1660.jpg" width="736" height="736" alt=""/>
+				<p class="esm-mahsool">عروسک سفره ماهی</p>
+				<div class="matn-ghemat">40,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				<img src="picture/ed36b9f049ff616b68c0e7617c36cdb2.jpg" width="500" height="483" alt=""/>
+				<p class="esm-mahsool">عروسک ماهی</p>
+				<div class="matn-ghemat">80,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				<img src="picture/299c6db112782efa44a7e9eef84a30c0.jpg" width="350" height="350" alt=""/>
+				<p class="esm-mahsool">عروسک فک</p>
+				<div class="matn-ghemat">130,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				<img src="picture/fc4bfe58971a77c7b8971ebbdac1c807.jpg" width="450" height="450" alt=""/>
+				<p class="esm-mahsool">عروسک ک.سه بامزه</p>
+				<div class="matn-ghemat">220,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+			</div>
+		</div>
+	</div>
+<div class="kadar-paeen">
+	<div class="navar-arib">جدید ترین ها</div>
+		<div class="moteharek-container">
+			<div class="aks-ha-moteharek">
+				<div class="har-aks">
+			    	<img src="picture/3d7b8e4e85560d59532c9962e47752c5.jpg" width="736" height="736" alt=""/>
+<p class="esm-mahsool">عروسک خرس کوچولو</p>
+				<div class="matn-ghemat">40,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+				</div>
+				<div class="har-aks">
+				  <img src="picture/4f395e0ebabeb46224e8e55bd5fb79f0.jpg" width="736" height="736" alt=""/>
+<p class="esm-mahsool">عروسک جغد</p>
+				<div class="matn-ghemat">45,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				  <img src="picture/6e59e9b35cae67cdd51e1217b6ea763e.jpg" width="736" height="736" alt=""/>
+<p class="esm-mahsool">عروسک فیل</p>
+				<div class="matn-ghemat">112,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				  <img src="picture/8256a441de6ddba833f4b9aac7228821.jpg" width="736" height="736" alt=""/>
+<p class="esm-mahsool">عروسک سگ پیتبول</p>
+				<div class="matn-ghemat">200,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				  <img src="picture/7ad516e5df8a8102b341d04ace369262.jpg" width="736" height="880" alt=""/>
+<p class="esm-mahsool">عروسک سنجاب خپل</p>
+				<div class="matn-ghemat">60,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				  <img src="picture/22e89bda207dce7bd6ec6dfa43b87bf6.jpg" width="736" height="736" alt=""/>
+<p class="esm-mahsool">عروسک روباه لاغر</p>
+				<div class="matn-ghemat">30,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				  <img src="picture/56ffaf7af97ebcd41e190062c30ab846.jpg" width="736" height="736" alt=""/>
+<p class="esm-mahsool">عروسک کیوی</p>
+				<div class="matn-ghemat">40,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				  <img src="picture/82d4e9c902fd4924b030c8b329cc7fb0.jpg" width="720" height="720" alt=""/>
+<p class="esm-mahsool">عروسک راکن خپل</p>
+				<div class="matn-ghemat">190,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				  <img src="picture/677901e029b51821689f3592359e0691.jpg" width="736" height="736" alt=""/>
+<p class="esm-mahsool">عروسک گوزن</p>
+				<div class="matn-ghemat">130,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				  <img src="picture/b2c039ad1be81f417c4e5227dd22161d.jpg" width="400" height="400" alt=""/>
+<p class="esm-mahsool">عروسک پنگوئن دایناسوری</p>
+				<div class="matn-ghemat">240,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+				<div class="har-aks">
+				  <img src="picture/f42020c2d6d50e65d2d1d881c76e5660.jpg" width="736" height="981" alt=""/>
+<p class="esm-mahsool">عروسک گربه بامزه</p>
+				<div class="matn-ghemat">70,000 تومان</div>
+					<button class="add-to-cart-btn" onclick="addToCart('اسم محصول', قیمت)">
+         افزودن به سبد خرید
+    </button>
+			  </div>
+			</div>
+	</div>
+</div>
+<h1>با ما در ارتباط باشید</h1>
+<div class="matn-ghemat">شماره تماس=09999999999</div>
+	<div class="esm-mahsool">آشنایی با ما</div> <div class="matn-ghemat">
+	  <p>داستان گوگولیا&nbsp;</p>
+	  <p> تماس با ما</p>
+	</div>
+	<div class="esm-mahsool" align="left">لینک های مفید</div>
+	<div class="matn-ghemat" align="left">خرید عروسک<br>
+	<p>عروسک پشمی </p>
+	لباس عروسکی <br>
+	</div>
+</body>
+</html>
